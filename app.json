@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "AI Habit Tracker",
+    "slug": "ai-habit-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "entryPoint": "./App.js",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios","android","web"]
+  }
+}

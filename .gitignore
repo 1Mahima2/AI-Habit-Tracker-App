@@ -1,0 +1,6 @@
+node_modules/
+.expo/
+.expo-shared/
+.env
+secrets.js
+npm-debug.log
